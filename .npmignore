@@ -1,0 +1,15 @@
+# Source and tests (publish only `files` from package.json; this is a safety net)
+src/
+coverage/
+*.spec.ts
+jest.config.js
+jest.integration.config.js
+tsconfig.json
+.DS_Store
+
+# Never ship these inside dist if present locally
+dist/**/*.spec.js
+dist/**/*.spec.d.ts
+dist/**/*.spec.js.map
+dist/coverage/
+dist/tsconfig.tsbuildinfo
