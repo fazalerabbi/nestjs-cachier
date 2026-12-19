@@ -35,6 +35,7 @@ export class CashierWebhookModule {
 
         return {
             module: CashierWebhookModule,
+            imports: options.imports ?? [],
             controllers: [WebhookController],
             providers,
             exports: [WebhookService, WebhookDispatcherService],
